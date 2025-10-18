@@ -1,0 +1,9 @@
+﻿**/models/**
+**/*.bin
+**/*.h5
+**/*.pth
+**/*.pt
+__pycache__/
+*.pyc
+.env
+node_modules/
